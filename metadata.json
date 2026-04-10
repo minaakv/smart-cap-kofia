@@ -1,0 +1,5 @@
+{
+  "name": "Smart Cap-Kofia",
+  "description": "IoT companion app for assistive navigation with real-time telemetry and safety alerts.",
+  "requestFramePermissions": []
+}
